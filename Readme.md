@@ -134,7 +134,7 @@
 | Current role | AI/ML Engineer in progress, research builder, open-source contributor |
 | Education | B.Tech CSE - Artificial Intelligence, Parul University |
 | Graduation | Expected May 2027 |
-| Location | Andhra Pradesh, India |
+| Location | Hyderabad,Telangana, India |
 | Open source | GirlScript Summer of Code 2026 selected contributor |
 | Portfolio | [maheshreddyml.netlify.app](https://maheshreddyml.netlify.app) |
 | GitHub | [github.com/MaheshReddy-ML](https://github.com/MaheshReddy-ML) |
