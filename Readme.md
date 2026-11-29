@@ -109,7 +109,7 @@
 <table>
   <tr>
     <td width="58%">
-      <h3>AI/ML undergraduate building practical intelligent systems</h3>
+      <h3>AI researcher and machine learning engineer</h3>
       <p>
         I am <b>Mahesh Reddy</b>, a <b>B.Tech Computer Science - Artificial Intelligence</b> student at
         <b>Parul University</b>, expected to graduate in <b>May 2027</b>.
@@ -310,20 +310,16 @@
 <table>
   <tr>
     <td width="50%">
-      <h3><a href="https://github.com/MaheshReddy-ML/MiniGPT-Emotional-Support">MiniGPT — Emotional Support</a></h3>
-      <p><b>A GPT-style transformer, built from scratch</b></p>
-      <p>Modern decoder architecture hand-built in PyTorch, a custom 16k BPE tokenizer, and 52,137 emotional-support dialogue pairs. V2 is a genuinely conversational support chatbot.</p>
-      <p>
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-        <img src="https://img.shields.io/badge/Transformer-7c3aed?style=flat-square" alt="Transformer" />
-        <img src="https://img.shields.io/badge/16k%20BPE-0891B2?style=flat-square" alt="16k BPE" />
-        <img src="https://img.shields.io/badge/52k%20pairs-22c55e?style=flat-square" alt="52k pairs" />
-      </p>
+      <h3><a href="https://github.com/MaheshReddy-ML/Nova">NOVA · Voice-first research agent</a></h3>
+      <p><b>From a spoken brief to a website proposal</b></p>
+      <p>Research a business, preview a website concept and review the outreach email in one local dashboard.</p>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Deepgram-174239?style=flat-square" alt="Deepgram" />
     </td>
     <td width="50%">
       <h3><a href="https://github.com/MaheshReddy-ML/AI-Companion">AI-Companion · Emora</a></h3>
       <p><b>A living, emotionally aware AI companion</b></p>
-      <p>Production-ready FastAPI + MongoDB system with multimodal emotion perception, contextual memory, and stable character modeling — so the AI remembers the person, not just the prompt.</p>
+      <p>Local Qwen3-4B chat, selective MongoDB memory and streaming speech drive a VRM avatar with lip sync, gaze and gestures.</p>
       <p>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
@@ -374,6 +370,20 @@
         <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" alt="MediaPipe" />
       </p>
     </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/MaheshReddy-ML/MiniGPT-Emotional-Support">MiniGPT — Emotional Support</a></h3>
+      <p><b>A GPT-style transformer, built from scratch</b></p>
+      <p>Modern decoder architecture hand-built in PyTorch, a custom 16k BPE tokenizer, and 52,137 emotional-support dialogue pairs. V2 is a genuinely conversational support chatbot.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/Transformer-7c3aed?style=flat-square" alt="Transformer" />
+        <img src="https://img.shields.io/badge/16k%20BPE-0891B2?style=flat-square" alt="16k BPE" />
+        <img src="https://img.shields.io/badge/52k%20pairs-22c55e?style=flat-square" alt="52k pairs" />
+      </p>
+    </td>
+    <td><h3><a href="https://github.com/MaheshReddy-ML/TraceAI">TraceAI</a></h3><p>Compare local model checkpoints using versioned probes, deterministic rubrics and inspectable raw responses.</p></td>
   </tr>
 </table>
 
@@ -684,3 +694,27 @@ flowchart TD
 <sub>Thanks for scrolling to the end of the map. ✦</sub>
 
 </div>
+
+## Portfolio development
+
+The portfolio is a React and Vite app hosted on Netlify. The site chapters live in `src/pages/`, with project and publication content in `src/data.ts` and the earlier study evidence in `src/data/studies.ts`.
+
+Use Node.js 22.22 or later and pnpm 10.18.
+
+```sh
+pnpm install --frozen-lockfile
+pnpm dev
+pnpm typecheck
+pnpm test
+pnpm build
+```
+
+Netlify publishes `dist/`. Legacy routes are mapped in `public/_redirects` and in the router for local previews.
+
+### Contact notifications
+
+Enable form detection for the Netlify project before deploying. Netlify stores verified submissions and invokes `netlify/functions/submission-created.mts` to send the branded notification to `maheshreddygit@gmail.com`. The notification’s **Reply** action addresses the visitor.
+
+Set `RESEND_API_KEY` and `CONTACT_FROM_EMAIL` in Netlify’s Functions environment. The sender address must belong to a domain verified in Resend. Keep the built-in Netlify notification enabled while checking the first branded delivery, then turn it off if you want one email per submission. The Vite preview does not process submissions.
+
+[Netlify Forms setup](https://docs.netlify.com/manage/forms/setup/) · [Netlify event functions](https://docs.netlify.com/build/functions/trigger-on-events/) · [Resend sending domains](https://resend.com/docs/dashboard/domains/introduction)

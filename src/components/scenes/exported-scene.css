@@ -1,0 +1,120 @@
+.fx-glow,
+.fx-flicker,
+.fx-rise,
+.fx-eq,
+.fx-twinkle {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.fx-glow {
+  animation: fx-glow var(--dur, 6s) ease-in-out infinite;
+}
+@keyframes fx-glow {
+  0%,
+  100% {
+    opacity: var(--lo, 0.55);
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: var(--hi, 1);
+    transform: scale(1.05);
+  }
+}
+.fx-flicker {
+  animation: fx-flicker var(--dur, 2.6s) linear infinite;
+}
+@keyframes fx-flicker {
+  0%,
+  100% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+  9% {
+    opacity: 0.7;
+    transform: scale(0.97);
+  }
+  14% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+  33% {
+    opacity: 0.82;
+  }
+  52% {
+    opacity: 1;
+    transform: scale(1.02);
+  }
+  71% {
+    opacity: 0.76;
+    transform: scale(0.98);
+  }
+  86% {
+    opacity: 0.95;
+  }
+}
+.fx-rise {
+  transform-origin: bottom center;
+  animation: fx-rise var(--dur, 4s) ease-out infinite;
+}
+@keyframes fx-rise {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scaleX(1);
+  }
+  25% {
+    opacity: var(--o, 0.45);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx, 6px), var(--dy, -50px)) scaleX(1.5);
+  }
+}
+.fx-eq {
+  animation: fx-eq var(--dur, 1s) ease-in-out infinite;
+}
+.fx-bottom {
+  transform-origin: bottom center;
+}
+@keyframes fx-eq {
+  0%,
+  100% {
+    transform: scaleY(var(--a, 0.25));
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+.fx-drift {
+  animation: fx-drift var(--dur, 60s) linear infinite;
+}
+@keyframes fx-drift {
+  from {
+    transform: translateX(var(--from, 0px));
+  }
+  to {
+    transform: translateX(var(--to, 100px));
+  }
+}
+.fx-drift-y {
+  animation: fx-drift-y var(--dur, 6s) steps(24) infinite;
+}
+@keyframes fx-drift-y {
+  from {
+    transform: translateY(var(--from, 0px));
+  }
+  to {
+    transform: translateY(var(--to, 100px));
+  }
+}
+.fx-twinkle {
+  animation: fx-twinkle var(--dur, 3s) ease-in-out infinite;
+}
+@keyframes fx-twinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 1;
+  }
+}

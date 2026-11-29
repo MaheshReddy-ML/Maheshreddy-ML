@@ -1,6 +1,238 @@
 {
-  "fetchedAt": "2026-09-20T11:34:54.871Z",
+  "fetchedAt": "2026-11-28T16:05:59.770642+00:00",
   "repos": [
+    {
+      "id": 1474645254,
+      "node_id": "R_kgDOV-VNBg",
+      "name": "Nova",
+      "full_name": "MaheshReddy-ML/Nova",
+      "private": false,
+      "owner": {
+        "login": "MaheshReddy-ML",
+        "id": 215822977,
+        "node_id": "U_kgDODN0ygQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/215822977?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/MaheshReddy-ML",
+        "html_url": "https://github.com/MaheshReddy-ML",
+        "followers_url": "https://api.github.com/users/MaheshReddy-ML/followers",
+        "following_url": "https://api.github.com/users/MaheshReddy-ML/following{/other_user}",
+        "gists_url": "https://api.github.com/users/MaheshReddy-ML/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/MaheshReddy-ML/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/MaheshReddy-ML/subscriptions",
+        "organizations_url": "https://api.github.com/users/MaheshReddy-ML/orgs",
+        "repos_url": "https://api.github.com/users/MaheshReddy-ML/repos",
+        "events_url": "https://api.github.com/users/MaheshReddy-ML/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/MaheshReddy-ML/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/MaheshReddy-ML/Nova",
+      "description": null,
+      "fork": false,
+      "url": "https://api.github.com/repos/MaheshReddy-ML/Nova",
+      "forks_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/forks",
+      "keys_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/teams",
+      "hooks_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/hooks",
+      "issue_events_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/events",
+      "assignees_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/tags",
+      "blobs_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/languages",
+      "stargazers_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/stargazers",
+      "contributors_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/contributors",
+      "subscribers_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/subscribers",
+      "subscription_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/subscription",
+      "commits_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/merges",
+      "archive_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/downloads",
+      "issues_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/labels{/name}",
+      "releases_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/MaheshReddy-ML/Nova/deployments",
+      "created_at": "2026-11-27T16:11:15Z",
+      "updated_at": "2026-11-27T16:12:30Z",
+      "pushed_at": "2026-11-28T16:02:12Z",
+      "git_url": "git://github.com/MaheshReddy-ML/Nova.git",
+      "ssh_url": "git@github.com:MaheshReddy-ML/Nova.git",
+      "clone_url": "https://github.com/MaheshReddy-ML/Nova.git",
+      "svn_url": "https://github.com/MaheshReddy-ML/Nova",
+      "homepage": null,
+      "size": 2389,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": "Python",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": false,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
+    },
+    {
+      "id": 1387531487,
+      "node_id": "R_kgDOUrQM3w",
+      "name": "TraceAI",
+      "full_name": "MaheshReddy-ML/TraceAI",
+      "private": false,
+      "owner": {
+        "login": "MaheshReddy-ML",
+        "id": 215822977,
+        "node_id": "U_kgDODN0ygQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/215822977?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/MaheshReddy-ML",
+        "html_url": "https://github.com/MaheshReddy-ML",
+        "followers_url": "https://api.github.com/users/MaheshReddy-ML/followers",
+        "following_url": "https://api.github.com/users/MaheshReddy-ML/following{/other_user}",
+        "gists_url": "https://api.github.com/users/MaheshReddy-ML/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/MaheshReddy-ML/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/MaheshReddy-ML/subscriptions",
+        "organizations_url": "https://api.github.com/users/MaheshReddy-ML/orgs",
+        "repos_url": "https://api.github.com/users/MaheshReddy-ML/repos",
+        "events_url": "https://api.github.com/users/MaheshReddy-ML/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/MaheshReddy-ML/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/MaheshReddy-ML/TraceAI",
+      "description": null,
+      "fork": false,
+      "url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI",
+      "forks_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/forks",
+      "keys_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/teams",
+      "hooks_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/hooks",
+      "issue_events_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/events",
+      "assignees_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/tags",
+      "blobs_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/languages",
+      "stargazers_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/stargazers",
+      "contributors_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/contributors",
+      "subscribers_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/subscribers",
+      "subscription_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/subscription",
+      "commits_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/merges",
+      "archive_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/downloads",
+      "issues_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/labels{/name}",
+      "releases_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/MaheshReddy-ML/TraceAI/deployments",
+      "created_at": "2026-09-25T13:16:29Z",
+      "updated_at": "2026-10-07T15:43:03Z",
+      "pushed_at": "2026-10-07T15:42:58Z",
+      "git_url": "git://github.com/MaheshReddy-ML/TraceAI.git",
+      "ssh_url": "git@github.com:MaheshReddy-ML/TraceAI.git",
+      "clone_url": "https://github.com/MaheshReddy-ML/TraceAI.git",
+      "svn_url": "https://github.com/MaheshReddy-ML/TraceAI",
+      "homepage": null,
+      "size": 1396,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": "Python",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
+    },
     {
       "id": 1150261416,
       "node_id": "R_kgDORI-YqA",
@@ -69,16 +301,16 @@
       "releases_url": "https://api.github.com/repos/MaheshReddy-ML/AI-Companion/releases{/id}",
       "deployments_url": "https://api.github.com/repos/MaheshReddy-ML/AI-Companion/deployments",
       "created_at": "2026-02-05T04:21:35Z",
-      "updated_at": "2026-09-19T12:00:36Z",
-      "pushed_at": "2026-09-19T12:00:33Z",
+      "updated_at": "2026-10-03T04:42:58Z",
+      "pushed_at": "2026-10-03T04:42:54Z",
       "git_url": "git://github.com/MaheshReddy-ML/AI-Companion.git",
       "ssh_url": "git@github.com:MaheshReddy-ML/AI-Companion.git",
       "clone_url": "https://github.com/MaheshReddy-ML/AI-Companion.git",
       "svn_url": "https://github.com/MaheshReddy-ML/AI-Companion",
       "homepage": null,
-      "size": 87801,
-      "stargazers_count": 1,
-      "watchers_count": 1,
+      "size": 88093,
+      "stargazers_count": 2,
+      "watchers_count": 2,
       "language": "Python",
       "has_issues": true,
       "has_projects": true,
@@ -91,7 +323,13 @@
       "archived": false,
       "disabled": false,
       "open_issues_count": 0,
-      "license": null,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
       "allow_forking": true,
       "is_template": false,
       "web_commit_signoff_required": false,
@@ -101,8 +339,15 @@
       "visibility": "public",
       "forks": 2,
       "open_issues": 0,
-      "watchers": 1,
-      "default_branch": "main"
+      "watchers": 2,
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1060227382,
@@ -172,14 +417,14 @@
       "releases_url": "https://api.github.com/repos/MaheshReddy-ML/Maheshreddy-ML/releases{/id}",
       "deployments_url": "https://api.github.com/repos/MaheshReddy-ML/Maheshreddy-ML/deployments",
       "created_at": "2025-09-19T15:13:59Z",
-      "updated_at": "2026-09-18T06:49:58Z",
-      "pushed_at": "2026-09-20T03:36:21Z",
+      "updated_at": "2026-09-23T04:08:56Z",
+      "pushed_at": "2026-11-28T06:27:57Z",
       "git_url": "git://github.com/MaheshReddy-ML/Maheshreddy-ML.git",
       "ssh_url": "git@github.com:MaheshReddy-ML/Maheshreddy-ML.git",
       "clone_url": "https://github.com/MaheshReddy-ML/Maheshreddy-ML.git",
       "svn_url": "https://github.com/MaheshReddy-ML/Maheshreddy-ML",
       "homepage": null,
-      "size": 2316,
+      "size": 6058,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "TypeScript",
@@ -205,7 +450,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1190217237,
@@ -308,7 +560,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1368175693,
@@ -411,7 +670,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1310956803,
@@ -514,7 +780,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1277997842,
@@ -617,7 +890,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1239663787,
@@ -726,7 +1006,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1258010416,
@@ -829,7 +1116,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1243259241,
@@ -932,7 +1226,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1237662671,
@@ -1041,7 +1342,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1236797238,
@@ -1144,7 +1452,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1196863593,
@@ -1247,7 +1562,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1181434057,
@@ -1350,7 +1672,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1177921029,
@@ -1453,7 +1782,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1035290503,
@@ -1562,7 +1898,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1045400998,
@@ -1671,7 +2014,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1044352581,
@@ -1774,7 +2124,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1018816244,
@@ -1877,7 +2234,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     },
     {
       "id": 1011095883,
@@ -1980,7 +2344,14 @@
       "forks": 0,
       "open_issues": 0,
       "watchers": 0,
-      "default_branch": "main"
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
     }
   ],
   "readmes": {

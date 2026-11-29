@@ -1,1 +1,7 @@
+/projects /lab 301
+/projects/:slug /lab/:slug 301
+/github /repositories 301
+/github/:name /repositories/:name 301
+/skills /about#skills 301
+/journey /work#journey 301
 /* /index.html 200
