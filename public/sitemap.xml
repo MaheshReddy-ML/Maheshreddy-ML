@@ -2,17 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://maheshreddyml.netlify.app/</loc></url>
   <url><loc>https://maheshreddyml.netlify.app/about</loc></url>
-  <url><loc>https://maheshreddyml.netlify.app/projects</loc></url>
-  <url><loc>https://maheshreddyml.netlify.app/projects/emora</loc></url>
-  <url><loc>https://maheshreddyml.netlify.app/projects/sentinelai</loc></url>
-  <url><loc>https://maheshreddyml.netlify.app/projects/minigpt</loc></url>
-  <url><loc>https://maheshreddyml.netlify.app/projects/sign-language</loc></url>
-  <url><loc>https://maheshreddyml.netlify.app/projects/student-risk</loc></url>
-  <url><loc>https://maheshreddyml.netlify.app/projects/customer-intelligence</loc></url>
-  <url><loc>https://maheshreddyml.netlify.app/projects/logistic-regression</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/work</loc></url>
   <url><loc>https://maheshreddyml.netlify.app/research</loc></url>
-  <url><loc>https://maheshreddyml.netlify.app/github</loc></url>
-  <url><loc>https://maheshreddyml.netlify.app/skills</loc></url>
-  <url><loc>https://maheshreddyml.netlify.app/journey</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/lab</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/repositories</loc></url>
   <url><loc>https://maheshreddyml.netlify.app/contact</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/lab/nova</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/lab/emora</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/lab/traceai</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/lab/jarvis</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/lab/sentinelai</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/lab/minigpt</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/lab/sign-language</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/lab/student-risk</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/lab/customer-intelligence</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/lab/lstm-chatbot-word2vec</loc></url>
+  <url><loc>https://maheshreddyml.netlify.app/lab/logistic-regression</loc></url>
 </urlset>

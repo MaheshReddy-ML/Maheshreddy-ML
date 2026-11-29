@@ -19,8 +19,25 @@ export type Study = {
 const step = (name: string, note: string): Step => ({ name, note });
 export const studies: Study[] = [
   {
+    slug: 'nova', name: 'NOVA', subtitle: 'A voice-first agent for research, websites and outreach',
+    category: 'AI Systems', color: 'pink', year: '2026',
+    question: 'What happens between asking for a website review and sending its owner a useful proposal?',
+    approach: 'NOVA turns a spoken brief into a research mission. Its dashboard keeps the source material, website concept and outreach draft together for review.',
+    tech: ['Python', 'FastAPI', 'SQLite', 'Deepgram'],
+    steps: [
+      step('Voice brief', 'Describe a business or supply a public website.'),
+      step('Research', 'Inspect public pages and collect evidence for the proposal.'),
+      step('Design studio', 'Preview the website concept alongside the findings.'),
+      step('Outreach', 'Review the introduction and choose whether to send it.'),
+    ],
+    evidence: [{value: 'Voice', label: 'mission input'}, {value: 'Web', label: 'research sources'}, {value: 'Email', label: 'reviewable outreach'}],
+    observations: ['The same mission connects a public source to a design decision and an editable introduction.'],
+    limits: 'Live speech, research and delivery depend on the services configured by the owner.',
+    repoPattern: '^Nova$',
+  },
+  {
     slug: 'emora',
-    name: 'Emora',
+    name: 'AI-Companion · Emora',
     subtitle: 'Local-first, emotion-aware AI companion',
     category: 'AI Systems',
     color: 'blue',
