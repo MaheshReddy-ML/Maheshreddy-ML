@@ -694,27 +694,3 @@ flowchart TD
 <sub>Thanks for scrolling to the end of the map. ✦</sub>
 
 </div>
-
-## Portfolio development
-
-The portfolio is a React and Vite app hosted on Netlify. The site chapters live in `src/pages/`, with project and publication content in `src/data.ts` and the earlier study evidence in `src/data/studies.ts`.
-
-Use Node.js 22.22 or later and pnpm 10.18.
-
-```sh
-pnpm install --frozen-lockfile
-pnpm dev
-pnpm typecheck
-pnpm test
-pnpm build
-```
-
-Netlify publishes `dist/`. Legacy routes are mapped in `public/_redirects` and in the router for local previews.
-
-### Contact notifications
-
-Enable form detection for the Netlify project before deploying. Netlify stores verified submissions and invokes `netlify/functions/submission-created.mts` to send the branded notification to `maheshreddygit@gmail.com`. The notification’s **Reply** action addresses the visitor.
-
-Set `RESEND_API_KEY` and `CONTACT_FROM_EMAIL` in Netlify’s Functions environment. The sender address must belong to a domain verified in Resend. Keep the built-in Netlify notification enabled while checking the first branded delivery, then turn it off if you want one email per submission. The Vite preview does not process submissions.
-
-[Netlify Forms setup](https://docs.netlify.com/manage/forms/setup/) · [Netlify event functions](https://docs.netlify.com/build/functions/trigger-on-events/) · [Resend sending domains](https://resend.com/docs/dashboard/domains/introduction)
