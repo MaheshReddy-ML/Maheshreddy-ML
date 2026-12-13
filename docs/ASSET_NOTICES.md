@@ -5,4 +5,4 @@
 - Mahesh Reddy supplied the résumé and local copies of the research papers.
 - The social-sharing image was generated for this portfolio using OpenAI image generation.
 - GitHub README text and images retain their source repositories’ licenses. Repository pages link to the originals.
-- The profile banner in `docs/profile/signal.svg` pairs an original animated waveform with lettering outlined from [Anek Latin](https://github.com/google/fonts/tree/main/ofl/aneklatin) and [Anek Telugu](https://github.com/google/fonts/tree/main/ofl/anektelugu). The contribution snake comes from the repository’s existing [Platane/snk](https://github.com/Platane/snk) workflow.
+- The original SVGs in `docs/profile/` use lettering outlined from [Anek Latin](https://github.com/google/fonts/tree/main/ofl/aneklatin) and [Anek Telugu](https://github.com/google/fonts/tree/main/ofl/anektelugu). The Tensor Harness Lab graphic uses [reported measurements](https://github.com/MaheshReddy-ML/tensor-harness-lab#measured-results). The other covers are illustrative. The contribution snake comes from the repository’s existing [Platane/snk](https://github.com/Platane/snk) workflow.
