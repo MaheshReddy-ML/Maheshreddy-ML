@@ -10,7 +10,7 @@ import { projects, repoUrl, repos, type Category, type Project } from '../data'
 import { ArrowRight, ArrowUpRight } from '../icons'
 import { wrap } from '../site'
 
-function Card({ p, i, className = '' }: { p: Project; i: number; className?: string }) {
+function Card({ p, i, vertical = false, className = '' }: { p: Project; i: number; vertical?: boolean; className?: string }) {
   return (
     <Link to={`/lab/${p.slug}`} data-cursor="Open case" className={`group relative flex flex-col border border-fg/25 bg-bg p-7 transition-colors duration-500 hover:border-accent md:p-9 ${className}`}>
       <div className="flex items-center justify-between font-mono text-[10.5px] uppercase tracking-[0.2em] text-muted">
@@ -22,7 +22,7 @@ function Card({ p, i, className = '' }: { p: Project; i: number; className?: str
       <h3 className="vf vf-cond group-hover:vf-wide mt-10 text-[clamp(52px,5.4vw,96px)] uppercase leading-[0.8] tracking-[-0.02em] transition-colors group-hover:text-accent">{p.name}</h3>
       <p className="mt-6 max-w-md text-[15.5px] leading-relaxed text-fg/75">{p.blurb}</p>
       <div className="mt-auto pt-10">
-        <Flow steps={p.pipeline} compact />
+        <Flow steps={p.pipeline} direction={vertical ? 'vertical' : 'horizontal'} compact />
       </div>
       <div className="mt-8 flex items-center justify-between border-t border-line pt-5">
         <span className="font-mono text-[10.5px] uppercase tracking-[0.16em] text-muted">{p.stack.slice(0, 3).join(' · ')}</span>
@@ -54,7 +54,7 @@ function Gallery() {
       <section className={`${wrap} space-y-5 border-t border-line py-20`}>
         {projects.map((p, i) => (
           <Reveal key={p.slug}>
-            <Card p={p} i={i} className="min-h-[560px]" />
+            <Card p={p} i={i} vertical className="min-h-[560px]" />
           </Reveal>
         ))}
       </section>

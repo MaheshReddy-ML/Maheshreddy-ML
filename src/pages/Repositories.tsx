@@ -6,23 +6,23 @@ import { PageIntro } from '../components/PageIntro'
 import { RepoTimeline } from '../components/RepoTimeline'
 import { Terminal, type TermLine } from '../components/Terminal'
 import { Label, Odometer, Reveal, ease } from '../components/motion'
-import { contributions, profile, repos, type Repo } from '../data'
+import { contributions, profile, publicRepos, repos, repoUrl, type Repo } from '../data'
 import { ArrowRight, ArrowUpRight, Github } from '../icons'
 import { wrap } from '../site'
 
-const recent = [...repos].filter((r) => r.kind !== 'fork').sort((a, b) => b.pushed.localeCompare(a.pushed)).slice(0, 5)
+const recent = publicRepos.slice(0, 5)
 const script: TermLine[] = [
   { cmd: 'gh repo list MaheshReddy-ML --limit 5' },
   ...recent.map((r) => ({ out: `${r.name.padEnd(18).slice(0, 18)} ${r.desc.slice(0, 34).toLowerCase()}` })),
-  { cmd: 'git clone github.com/MaheshReddy-ML/Nova' },
-  { out: "Cloning into 'Nova'... done." },
+  { cmd: 'git clone https://github.com/MaheshReddy-ML/tensor-harness-lab' },
+  { out: "Cloning into 'tensor-harness-lab'... done." },
 ]
 
 const kinds: { k: 'all' | Repo['kind']; label: string }[] = [
   { k: 'all', label: 'All' },
   { k: 'case', label: 'Case studies' },
   { k: 'study', label: 'Studies' },
-  { k: 'fork', label: 'Forks' },
+  { k: 'fork', label: 'Past forks' },
 ]
 const fmt = (d: string) => new Date(d).toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: '2-digit' })
 
@@ -56,7 +56,7 @@ function Table() {
                 <span className="relative flex items-center gap-2 font-mono text-[15px] transition-colors group-hover:text-bg md:col-span-4">
                   <span className="truncate">{r.name}</span>
                   {r.kind === 'case' && <span className="shrink-0 bg-accent px-1.5 py-0.5 text-[9px] uppercase tracking-[0.14em] text-accent-fg">case</span>}
-                  {r.kind === 'fork' && <span className="shrink-0 border border-current px-1.5 py-0.5 text-[9px] uppercase tracking-[0.14em] opacity-60">fork</span>}
+                  {r.kind === 'fork' && <span className="shrink-0 border border-current px-1.5 py-0.5 text-[9px] uppercase tracking-[0.14em] opacity-60">past fork</span>}
                   {r.stars ? <span className="shrink-0 text-[11px] text-muted group-hover:text-bg/60">★ {r.stars}</span> : null}
                 </span>
                 <span className="relative text-[14.5px] text-muted transition-colors group-hover:text-bg/70 md:col-span-5">{r.desc}</span>
@@ -74,6 +74,10 @@ function Table() {
                   <Link to={`/lab/${r.slug}`} data-cursor="Case study" className={cls}>
                     {inner}
                   </Link>
+                ) : r.kind === 'fork' ? (
+                  <a href={repoUrl(r.name)} target="_blank" rel="noreferrer" data-cursor="Merged PR" className={cls}>
+                    {inner}
+                  </a>
                 ) : (
                   <Link to={`/repositories/${encodeURIComponent(r.name)}`} data-cursor="Repository" className={cls}>
                     {inner}
@@ -96,7 +100,7 @@ export default function Repositories() {
         meta="Appendix to chapter 05"
         label="Repositories"
         title="Repos"
-        intro={`${repos.length} public repositories. Most of what I build ships as source — clone it, break it, tell me what you find.`}
+        intro={`${publicRepos.length} public repositories and ${contributions.length} past contributions. Most of what I build ships as source — clone it, break it, tell me what you find.`}
         aside={<Terminal lines={script} minH={270} />}
         asideClass="md:col-span-6 md:col-start-7 lg:col-span-5 lg:col-start-8"
       >
@@ -134,10 +138,10 @@ export default function Repositories() {
             <div className="mt-10 border-t border-line">
               {contributions.map((c, i) => (
                 <Reveal key={c.pr} delay={i * 0.08}>
-                  <a href={`https://github.com/${c.repo}/pull/${c.pr.slice(1)}`} target="_blank" rel="noreferrer" data-cursor="GitHub" className="group grid grid-cols-[72px_1fr_auto] items-baseline gap-4 border-b border-line py-5">
+                  <a href={`https://github.com/${c.repo}/pull/${c.pr.slice(1)}`} target="_blank" rel="noreferrer" data-cursor="GitHub" className="group grid grid-cols-[auto_minmax(0,1fr)_auto] items-baseline gap-3 sm:grid-cols-[72px_1fr_auto] sm:gap-4 border-b border-line py-5">
                     <span className="font-mono text-[13px] text-accent">PR {c.pr}</span>
                     <span>
-                      <span className="block font-mono text-[14px] transition-colors group-hover:text-accent">{c.repo}</span>
+                      <span className="block font-mono text-[14px] [overflow-wrap:anywhere] transition-colors group-hover:text-accent">{c.repo}</span>
                       <span className="mt-1 block text-[14.5px] text-muted">{c.what}</span>
                     </span>
                     <span className={`px-2 py-1 font-mono text-[10px] uppercase tracking-[0.14em] ${c.status === 'Merged' ? 'bg-hi text-[#0d0e10]' : 'border border-line text-muted'}`}>{c.status}</span>

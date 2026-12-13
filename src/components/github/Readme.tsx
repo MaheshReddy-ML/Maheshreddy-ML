@@ -9,7 +9,6 @@ function assetUrl(src: string, repo: string, branch: string, path: string) {
       'raw.githubusercontent.com',
       'github.com',
       'user-images.githubusercontent.com',
-      'github.com',
     ].includes(u.hostname)
       ? safeUrl(u.href)
       : null;
@@ -50,10 +49,13 @@ export default function Readme({
             <span key={j}>[Image: {match[2] || 'see GitHub README'}]</span>
           );
         }
+        const root = `https://github.com/MaheshReddy-ML/${encodeURIComponent(repo)}`;
         const url =
           safeUrl(match[3]) ||
           safeUrl(
-            `https://github.com/MaheshReddy-ML/${encodeURIComponent(repo)}/blob/${encodeURIComponent(branch)}/${match[3]}`,
+            match[3].startsWith('#')
+              ? root + match[3]
+              : `${root}/blob/${encodeURIComponent(branch)}/${match[3]}`,
           );
         return url ? (
           <a key={j} href={url} target="_blank" rel="noreferrer">
@@ -86,6 +88,14 @@ export default function Readme({
       code.push(line);
       return;
     }
+    // Keep the preview text-only for HTML layout and badges. Never inject repository HTML.
+    if (/^\s*</.test(line)) {
+      const heading = line.match(/^\s*<(?:h[1-6]|summary)\b[^>]*>(.*?)<\/(?:h[1-6]|summary)>/i);
+      if (heading) nodes.push(<h3 key={i}>{heading[1].replace(/<[^>]+>/g, '')}</h3>);
+      return;
+    }
+    if (/^\s*\[?!\[[^\]]*\]\(https:\/\/img\.shields\.io\//.test(line)) return;
+    line = line.replace(/^\[(!\[[^\]]*\]\([^)]+\))\]\([^)]+\)$/, '$1');
     if (/^#{1,6} /.test(line)) {
       nodes.push(<h3 key={i}>{inline(line.replace(/^#+ /, ''))}</h3>);
     } else if (line.trim()) {

@@ -120,8 +120,44 @@ export type Project = {
 
 const gh = (r: string) => `https://github.com/MaheshReddy-ML/${r}`
 const scaling = studies.find((study) => study.slug === 'logistic-regression')!
+const harness = studies.find((study) => study.slug === 'tensor-harness-lab')!
 
 export const projects: Project[] = [
+  {
+    slug: harness.slug,
+    name: harness.name,
+    tag: 'Model evaluation',
+    category: 'Evaluation',
+    year: harness.year,
+    subtitle: harness.subtitle,
+    blurb: 'Can a model read less and still answer correctly? Compare context policies and experimental weight edits on the same tasks, then inspect each regression.',
+    overview: [
+      harness.approach,
+      'In one study, the model read 29% fewer input tokens but got fewer answers right. The paired reports let you open a failed case and see which supporting passage went missing.',
+    ],
+    stack: harness.tech,
+    pipeline: ['Cases', 'Baseline', 'Proposal', 'Replay', 'Decision'],
+    highlights: [
+      'Compare instructions and context selection while keeping model weights fixed.',
+      'Test a proposed weight edit against the original model and two matched random edits.',
+      'Inspect the evidence for each answer and roll back to a previous checkpoint.',
+      'Try the offline demo without downloading a model or setting up an API key.',
+    ],
+    facts: [
+      { value: 192, label: 'held-out questions in the context study' },
+      { value: 2, label: 'Qwen models tested on each question' },
+      { value: 4, label: 'context budgets' },
+    ],
+    repo: gh('tensor-harness-lab'),
+    quickstart: [
+      { cmd: "python -m pip install -e '.[test]'" },
+      { cmd: 'thlab doctor' },
+      { cmd: 'run_dir="$(mktemp -d)/trial"' },
+      { cmd: 'thlab demo --mode joint --weak-edit --out "$run_dir" --format text' },
+      { cmd: 'thlab report "$run_dir" --format markdown' },
+    ],
+    featured: true,
+  },
   {
     slug: 'nova',
     name: 'Nova',
@@ -454,12 +490,15 @@ export type Repo = {
   topic?: string
 }
 
-/** Public repositories on github.com/MaheshReddy-ML. */
+/** Public repositories and past contributions, ordered by last push. */
 export const repos: Repo[] = [
-  { name: 'Nova', desc: 'Voice-first personal agent for research, websites and outreach', lang: 'Python', pushed: '2026-11-28', kind: 'case', slug: 'nova' },
-  { name: 'Maheshreddy-ML', desc: 'Source for this portfolio and GitHub profile', lang: 'TypeScript', pushed: '2026-11-28', kind: 'study', topic: 'Portfolio' },
-  { name: 'TraceAI', desc: 'Behavioural analysis for local LLM checkpoints', lang: 'Python', pushed: '2026-10-07', kind: 'case', slug: 'traceai' },
-  { name: 'AI-Companion', desc: 'Emora — local-first, emotion-aware companion', lang: 'Python', pushed: '2026-10-03', stars: 2, kind: 'case', slug: 'emora' },
+  { name: 'tensor-harness-lab', desc: 'Paired tests for context policies and experimental weight edits', lang: 'Python', pushed: '2026-12-12', kind: 'case', slug: 'tensor-harness-lab' },
+  { name: 'Nova', desc: 'Voice-first personal agent for research, websites and outreach', lang: 'Python', pushed: '2026-12-12', kind: 'case', slug: 'nova' },
+  { name: 'Maheshreddy-ML', desc: 'Source for this portfolio and GitHub profile', lang: 'TypeScript', pushed: '2026-12-12', kind: 'study', topic: 'Portfolio' },
+  { name: 'TraceAI', desc: 'Behavioural analysis for local LLM checkpoints', lang: 'Python', pushed: '2026-12-08', kind: 'case', slug: 'traceai' },
+  { name: 'myMLlib', desc: 'Regression and neural nets with manual backprop + Adam, on pure NumPy', lang: 'Python', pushed: '2026-12-08', kind: 'study', topic: 'From scratch' },
+  { name: 'AI-Companion', desc: 'Emora — local-first, emotion-aware companion', lang: 'Python', pushed: '2026-12-08', stars: 2, kind: 'case', slug: 'emora' },
+  { name: 'Hyderabad_House_Rent_Predictor', desc: 'Linear regression by manual gradient descent on messy local listings', lang: 'Python', pushed: '2026-12-08', kind: 'study', topic: 'From scratch' },
   { name: 'Jarvis', desc: 'Local-first voice assistant with live tools', lang: 'Python', pushed: '2026-09-13', kind: 'case', slug: 'jarvis' },
   { name: 'SentinelAI', desc: 'Enterprise AI governance for financial AI systems', lang: 'Python', pushed: '2026-07-26', kind: 'case', slug: 'sentinelai' },
   { name: 'PropertyShield-AI', desc: 'Work in progress', lang: null, pushed: '2026-06-23', kind: 'wip' },
@@ -472,19 +511,23 @@ export const repos: Repo[] = [
   { name: 'Sign_language_detection', desc: 'CNN + SignFormer, real-time webcam inference', lang: 'Python', pushed: '2026-03-24', kind: 'case', slug: 'sign-language' },
   { name: 'lstm-chatbot-word2vec', desc: 'Dialogue before transformers — Word2Vec semantics + two-layer LSTM, temperature sampling', lang: 'Python', pushed: '2026-03-14', kind: 'case', slug: 'lstm-chatbot-word2vec' },
   { name: 'shakespeare-text-generator-lstm', desc: 'Bidirectional LSTM language model trained on Shakespeare dialogue', lang: 'Python', pushed: '2026-03-10', kind: 'study', topic: 'NLP' },
-  { name: 'myMLlib', desc: 'Regression and neural nets with manual backprop + Adam, on pure NumPy', lang: 'Python', pushed: '2025-12-20', kind: 'study', topic: 'From scratch' },
   { name: 'EmailFilterAI', desc: 'TF-IDF + neural spam classifier — 98.65% test accuracy', lang: 'Python', pushed: '2025-08-28', kind: 'study', topic: 'NLP' },
   { name: 'Kaggle', desc: 'Competition notebooks — Titanic with feature engineering and XGBoost', lang: 'Python', pushed: '2025-08-25', kind: 'study', topic: 'Tabular ML' },
   { name: 'Breast-Cancer-Detection', desc: 'Logistic regression from scratch, no ML libraries — 92%+ accuracy', lang: 'Python', pushed: '2025-07-13', kind: 'case', slug: 'logistic-regression' },
-  { name: 'Hyderabad_House_Rent_Predictor', desc: 'Linear regression by manual gradient descent on messy local listings', lang: 'Python', pushed: '2025-06-30', kind: 'study', topic: 'From scratch' },
 ]
 
-export const repoUrl = (name: string) => gh(name)
+export const publicRepos = repos.filter((repo) => repo.kind !== 'fork')
 
 export const contributions = [
   { repo: 'aliviahossain/Disease-prediction', pr: '#246', status: 'Merged', what: 'Standardised preprocessing module under backend/preprocessing.' },
   { repo: 'SdSarthak/AegisAI', pr: '#338', status: 'Merged', what: 'Standardised ML training pipeline for Guard Safety Prediction.' },
 ]
+
+// The original forks are gone, but the merged changes are still available upstream.
+export function repoUrl(name: string) {
+  const change = contributions.find((c) => c.repo.endsWith('/' + name))
+  return change ? `https://github.com/${change.repo}/pull/${change.pr.slice(1)}` : gh(name)
+}
 
 /** his own words, from the GitHub profile README */
 export const modes = [

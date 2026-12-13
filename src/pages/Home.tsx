@@ -11,19 +11,19 @@ import { usePalette } from '../components/palette'
 import { Scope } from '../components/Scope'
 import { Transcript } from '../components/Transcript'
 import { Label, Magnetic, Marquee, Odometer, ProximityText, Reveal, Scramble, ScrollWords, Waveform, ease, useReady } from '../components/motion'
-import { experience, projects, publications, repos, skills, type Category } from '../data'
+import { experience, projects, publications, publicRepos, skills, type Category } from '../data'
 import { ArrowRight, ArrowUpRight, Braces, Layers, Mic, Network } from '../icons'
 import { railPages, wrap } from '../site'
 
-const latest = [...repos].filter((r) => r.kind !== 'fork').sort((a, b) => b.pushed.localeCompare(a.pushed))[0]
+const latest = publicRepos.find((repo) => repo.kind === 'case')!
 const fmtDate = (d: string) => new Date(d).toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })
 
 /** A small departures-board of what is actually happening right now. */
 function NowBoard() {
-  const nova = projects[0]
+  const build = projects.find((project) => project.slug === latest.slug)!
   const rows = [
     { k: 'Now', v: `${experience[0].role} — ${experience[0].org}`, sub: experience[0].period, to: '/work' },
-    { k: 'Latest build', v: `${nova.name} — ${nova.subtitle.toLowerCase()}`, sub: `Last push ${fmtDate(latest.pushed)}`, to: `/lab/${nova.slug}` },
+    { k: 'Latest build', v: `${build.name} — ${build.subtitle.toLowerCase()}`, sub: `Last push ${fmtDate(latest.pushed)}`, to: `/lab/${build.slug}` },
     { k: 'Latest paper', v: 'TraceAI — reproducible behavioural analysis of local LLMs', sub: 'Preprint · Zenodo', to: '/research' },
     { k: 'Studying', v: 'B.Tech CSE (AI & Data Science), Parul University', sub: 'Graduating May 2027', to: '/about' },
   ]
@@ -188,7 +188,7 @@ function Statement() {
 
 const stats = [
   { v: 2, label: 'Published papers, first author' },
-  { v: repos.filter((r) => r.kind !== 'fork').length, label: 'Public repositories on GitHub' },
+  { v: publicRepos.length, label: 'Public repositories on GitHub' },
   { v: 3, suffix: '+', label: 'Production ML repos, merged PRs' },
   { v: 50, prefix: 'Top ', label: 'Nothing Essential Lab, global' },
 ]
@@ -302,7 +302,7 @@ function ShippingLog() {
           </h2>
           <Reveal className="md:col-span-4 md:col-start-9">
             <p className="text-[16px] leading-relaxed text-muted">
-              {repos.length} public repositories, from a from-scratch rent predictor in mid-2025 to Nova this month. Each stem is a repo, placed on its last push.
+              {publicRepos.length} public repositories, from my first rent predictor to Tensor Harness Lab. The timeline also includes past contributions, placed by their last push.
             </p>
           </Reveal>
         </div>

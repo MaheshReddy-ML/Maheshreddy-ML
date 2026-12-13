@@ -19,6 +19,35 @@ export type Study = {
 const step = (name: string, note: string): Step => ({ name, note });
 export const studies: Study[] = [
   {
+    slug: 'tensor-harness-lab',
+    name: 'Tensor Harness Lab',
+    subtitle: 'Paired tests for small language models',
+    category: 'Research',
+    color: 'blue',
+    year: '2026',
+    question: 'What does a smaller context window cost in correct answers?',
+    approach:
+      'Tensor Harness Lab runs the same questions through two versions of a small language model setup. You can change which evidence the model keeps, try a bounded weight edit, and inspect the answers that changed.',
+    tech: ['Python', 'MLX', 'Qwen', 'BM25'],
+    steps: [
+      step('Baseline', 'Run each case with the original model and record its answer, supporting evidence and token use.'),
+      step('Proposal', 'Change how the model selects context or propose a small, reversible edit to its weights.'),
+      step('Paired test', 'Replay the same cases and compare answers side by side. Weight edits also face two random edits of the same size.'),
+      step('Decision', 'Check for regressions. If the edit fails, keep the last accepted configuration. The deployed model runs independently of the teacher.'),
+    ],
+    evidence: [
+      { value: '6,517 → 4,629', label: 'mean input tokens per task, unmanaged vs. optimised context' },
+      { value: '43 → 21', label: 'exact answers out of 384 model–question pairs' },
+      { value: '44 / 96', label: 'exact answers for both the original and edited model in a separate weight experiment' },
+    ],
+    observations: [
+      'Using 29% fewer input tokens came at a cost. The optimised policy lost 22 exact answers against the unmanaged baseline.',
+      'Using the base instructions at a similar token budget yielded 38 exact answers. The choice of instructions mattered even when the input length barely changed.',
+    ],
+    limits: 'The context study used 192 held-out questions, two Qwen models and four context budgets. The results describe those runs only.',
+    repoPattern: '^tensor-harness-lab$',
+  },
+  {
     slug: 'nova', name: 'NOVA', subtitle: 'A voice-first agent for research, websites and outreach',
     category: 'AI Systems', color: 'pink', year: '2026',
     question: 'What happens between asking for a website review and sending its owner a useful proposal?',

@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import Readme from '../components/github/Readme'
 import { PageIntro } from '../components/PageIntro'
-import { projects } from '../data'
+import { projects, repoUrl } from '../data'
 import { fallback, getCatalog, getDetail, type RepoDetail } from '../lib/github/client'
 import type { Project } from '../lib/projects/normalize'
 import { wrap } from '../site'
@@ -37,13 +37,15 @@ function RepositoryContent({ name }: { name: string }) {
 
   if (!repo) return loading ? <p className={`${wrap} py-32`} role="status">Opening repository…</p> : <NotFound />
   const project = projects.find(({ repo: url }) => url.toLowerCase() === repo.html_url.toLowerCase())
+  const repoLink = repoUrl(repo.name)
+  const pastFork = repo.fork && repoLink !== repo.html_url
   const action = 'border border-line px-4 py-2 hover:border-accent hover:text-accent'
 
   return (
     <>
-      <PageIntro n="R" label="Repository" title={repo.name} intro={repo.summary}>
+      <PageIntro n="R" label={pastFork ? 'Past contribution' : 'Repository'} title={project?.name ?? repo.name.replace(/[-_]/g, ' ')} intro={repo.summary}>
         <div className="mt-6 flex flex-wrap gap-2 text-sm">
-          <a className={action} href={repo.html_url} target="_blank" rel="noreferrer">Open on GitHub</a>
+          <a className={action} href={repoLink} target="_blank" rel="noreferrer">{pastFork ? 'View merged PR' : 'Open on GitHub'}</a>
           {project && <Link className={action} to={`/lab/${project.slug}`}>Case study</Link>}
           {repo.homepage && <a className={action} href={repo.homepage} target="_blank" rel="noreferrer">Project homepage</a>}
           <Link className={action} to="/repositories">All repositories</Link>
@@ -52,8 +54,8 @@ function RepositoryContent({ name }: { name: string }) {
           {[repo.language, repo.fork && 'Fork', `${repo.stargazers_count} stars`, `${repo.forks_count} forks`, `Last push ${repo.pushed_at.slice(0, 10)}`].filter(Boolean).join(' · ')}
         </p>
       </PageIntro>
-      <div className={`${wrap} grid gap-12 border-t border-line py-20 md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]`}>
-        <section>
+      {!pastFork && <div className={`${wrap} grid gap-12 border-t border-line py-20 md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]`}>
+        <section className="min-w-0">
           <h2 className="vf mb-5 text-[32px]">README</h2>
           {loading ? <p role="status">Loading repository details…</p> : detail?.readme ? (
             <>
@@ -89,7 +91,7 @@ function RepositoryContent({ name }: { name: string }) {
             ) : <p>Contributor information is unavailable.</p>}
           </section>
         </div>
-      </div>
+      </div>}
     </>
   )
 }

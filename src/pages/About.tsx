@@ -55,7 +55,7 @@ export default function About() {
             <Reveal>
               <p className="pt-6">
                 I like building projects that go beyond notebooks — from-scratch GPTs, clean data pipelines, model evaluation, deployed APIs and
-                documentation someone else can actually use. Lately that means voice agents like Nova and Jarvis, and TraceAI for watching models change.
+                documentation someone else can actually use. I build voice agents like Nova and Jarvis. With TraceAI and Tensor Harness Lab, I test what changes when I swap a model checkpoint or shorten its context.
                 I'm first author on two published papers, and nearly everything I build ships as open source.
               </p>
             </Reveal>

@@ -1,5 +1,5 @@
-import { existsSync } from 'node:fs';
-import { profile, projects, publications, repos, repoUrl } from '../src/data';
+import { existsSync, readFileSync } from 'node:fs';
+import { profile, projects, publications, publicRepos, repos, repoUrl } from '../src/data';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
@@ -99,4 +99,33 @@ void test('Research entries open a matching case study and retain their local PD
     }
   }
   assert.ok(existsSync(new URL(`../public${profile.links.resume}`, import.meta.url)));
+});
+
+void test('Published case studies have matching repository data, README previews and sitemap routes', () => {
+  const sitemap = readFileSync(new URL('../public/sitemap.xml', import.meta.url), 'utf8');
+  for (const project of projects) {
+    const repo = publicRepos.find((item) => item.slug === project.slug);
+    assert.ok(repo, project.slug);
+    assert.ok(repo.name in snapshot.readmes, repo.name);
+    assert.ok(sitemap.includes(`<loc>${profile.links.site}/lab/${project.slug}</loc>`), project.slug);
+  }
+  for (const repo of repos) {
+    const saved = snapshot.repos.find((item) => item.name === repo.name)!;
+    assert.equal(repo.pushed, saved.pushed_at.slice(0, 10), repo.name);
+    if (repo.kind === 'fork') assert.match(repoUrl(repo.name), /\/pull\/\d+$/);
+  }
+});
+
+void test('The profile links to current projects and keeps both contribution snakes', () => {
+  const readme = readFileSync(new URL('../Readme.md', import.meta.url), 'utf8');
+  assert.equal(snapshot.readmes['Maheshreddy-ML'].text, readme);
+  for (const project of projects.filter((item) => item.featured)) {
+    assert.ok(readme.includes(`(${project.repo})`), project.slug);
+  }
+  for (const match of readme.matchAll(/\(https:\/\/github\.com\/MaheshReddy-ML\/([\w.-]+)/g)) {
+    assert.ok(publicRepos.some(({ name }) => name === match[1]), match[1]);
+  }
+  for (const theme of ['', '-dark']) {
+    assert.ok(readme.includes(`/output/github-contribution-grid-snake${theme}.svg`));
+  }
 });
