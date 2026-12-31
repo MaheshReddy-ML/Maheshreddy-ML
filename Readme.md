@@ -18,6 +18,10 @@ I’m Mahesh, an AI research intern at **GYT Workz** and a student at **Parul Un
 </picture>
 </p>
 
+<p align="center">
+  <a href="https://github.com/MaheshReddy-ML?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31"><img src="docs/profile/contributions-2026.svg" alt="2026 milestone of 1,000+ GitHub contributions"></a>
+</p>
+
 [![Tensor Harness Lab — exact answers out of 384. Unmanaged 43, optimised 21, base instructions 38.](docs/profile/tensor-harness-lab.svg)](https://github.com/MaheshReddy-ML/tensor-harness-lab)
 
 **How much can you cut from a prompt before the model loses the answer?**
